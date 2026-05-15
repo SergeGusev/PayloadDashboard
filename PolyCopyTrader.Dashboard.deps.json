@@ -12,6 +12,7 @@
           "Microsoft.Extensions.Configuration.Binder": "10.0.7",
           "Microsoft.Extensions.Configuration.EnvironmentVariables": "10.0.7",
           "Microsoft.Extensions.Configuration.Json": "10.0.7",
+          "Npgsql": "10.0.2",
           "PolyCopyTrader.Domain": "1.0.0",
           "PolyCopyTrader.Polymarket": "1.0.0",
           "PolyCopyTrader.Storage": "1.0.0",
